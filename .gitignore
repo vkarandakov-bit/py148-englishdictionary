@@ -1,0 +1,12 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+pysql-diplom-py148.iml
+main_shablon.py
+screenshot.png
+guide_app1.py
+gigaide.properties
+
